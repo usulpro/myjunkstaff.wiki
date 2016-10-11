@@ -1,0 +1,1 @@
+check this [fav](https://github.com/UsulPro/myjunkstaff/wiki/my-fav-page)
