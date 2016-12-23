@@ -9,3 +9,7 @@ It's very awsome Wiki for a very junk **stuff**
 ![mocha](wiki/images/mocha.png)
 ![react](wiki/images/react.png)
 ![NodeJS](wiki/images/NodeJS.png)
+
+AAAAAAAAAAAAAAAAAAAA
+
+[Mocha](https://raw.githubusercontent.com/wiki/UsulPro/myjunkstaff/images/mocha.png)
