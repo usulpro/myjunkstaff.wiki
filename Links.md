@@ -1,5 +1,7 @@
 check this [fav](https://github.com/UsulPro/myjunkstaff/wiki/my-fav-page)
 
-![Theming](docs/doc/logoReact-theming.png)
+[![docs/doc/logoReact-theming.png](docs/doc/logoReact-theming.png)](docs/doc/logoReact-theming.png)
+
+![Theming](https://github.com/UsulPro/myjunkstaff/raw/master/docs/doc/logoReact-theming.png)
 
 [<img src="../docs/doc/logoReact-theming.png" align="right" class="logo"/>](../docs/doc/)
