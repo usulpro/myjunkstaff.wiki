@@ -4,8 +4,8 @@
 
 It's very awsome Wiki for a very junk **stuff**
 
-![webpack](../images/webpack.png)
-![eslint](../images/eslint.png)
-![mocha](../images/mocha.png)
-![react](../images/react.png)
-![NodeJS](../images/NodeJS.png)
+![webpack](wiki/images/webpack.png)
+![eslint](wiki/images/eslint.png)
+![mocha](wiki/images/mocha.png)
+![react](wiki/images/react.png)
+![NodeJS](wiki/images/NodeJS.png)
