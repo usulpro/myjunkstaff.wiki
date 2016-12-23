@@ -4,4 +4,8 @@
 
 It's very awsome Wiki for a very junk **stuff**
 
-[<img src="docs/doc/logoReact-theming.png" align="right" class="logo"/>](docs/doc/)
+![webpack](images/webpack.png)
+![eslint](images/eslint.png)
+![mocha](images/mocha.png)
+![react](images/react.png)
+![NodeJS](images/NodeJS.png)
