@@ -12,4 +12,4 @@ It's very awsome Wiki for a very junk **stuff**
 
 AAAAAAAAAAAAAAAAAAAA
 
-[Mocha](https://raw.githubusercontent.com/wiki/UsulPro/myjunkstaff/images/mocha.png)
+![Mocha](https://raw.githubusercontent.com/wiki/UsulPro/myjunkstaff/images/mocha.png)
